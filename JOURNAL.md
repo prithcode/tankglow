@@ -3,7 +3,7 @@ title: "TankGlow — Smart Aquarium LED Lighting"
 github: "https://github.com/prithcode/tankglow"
 description: "TankGlow is a DIY smart aquarium light I’m building with an ESP32 and an addressable LED strip. My goal is to control the color and brightness from my phone and automate a daily lighting schedule with gradual sunrise and sunset transitions. I’ll be documenting the wiring, setup, and testing on GitHub."
 created_at: "2026-12-08"
-total_time: "9h"
+total_time: "11h"
 ---
 
 # December 11, 2026: Full research on the parts and wiring diagrams
@@ -15,7 +15,7 @@ I spent this session researching and planning. I checked that every part works w
 
 ## Choosing the software
 
-I compared WLED with the Arduino IDE. WLED won because I only want a temperature readout, not lights that react to it. It gives me a phone app, effects, and sunrise/sunset schedules, with no code for the lighting side. The temperature sensor will run on a separate ESP32 SuperMini I already have, using ESPHome with its built-in web page, so I don't need a custom WLED build. But if I want more complexity or just for fun I will probably use Arduino IDE.
+I compared WLED with the Arduino IDE. WLED seems better because I only want a temperature readout, not lights that react to it. It gives me a phone app, effects, and sunrise/sunset schedules, with no code for the lighting side. The temperature sensor will run on a separate ESP32 SuperMini I already have, using ESPHome with its built-in web page, so I don't need a custom WLED build. But if I want more complexity or just for fun I will probably use Arduino IDE.
 
 ## Checking compatibility
 
@@ -54,7 +54,7 @@ Finished the full wiring schematic for the aquarium light in KiCad. This is the 
 
 The big change from the first version is a 74AHCT125 level shifter between GPIO16 and the strip, since the ESP32's 3.3V data signal is too weak for a 12V strip, especially over a long wire. I tied all the unused pins on the chip to ground and marked the unused outputs as no connects. There's a 330 ohm resistor between the chip and the strip's DI pin, plus a 100 nF cap on the 5V side and a big cap across the 12V at the strip.
 
-I also used WAGO lever connectors for every junction, so I can rewire things while I'm testing. One of them is a 5 pin that handles the strip's ground and BI, the cap, and a link to the logic ground.
+I also used WAGO lever connectors for mostly every junction, so I can rewire things while I'm testing. One of them is a 5 pin that handles the strip's ground and BI, the cap, and a link to the logic ground.
 
 Next, i'm probably gonna build the water proof box for the electronics.
 
@@ -71,3 +71,18 @@ The enclosure is a super simple rectangular box with rounded outer corners and a
 ![](https://fabricate.hackclub-assets.com/9da522052cb329386ff008faace166a0f408fe9adc4a1f79bea728af1297846f/image-png/Screenshot%202026-12-12%20141835.png)
 
 **Total time spent: 1h 30m**
+
+# December 12, 2026 (entry 3): Made a UI for the DS180 temp module and and LED strip
+<!-- fabricate:entry 6086 -->
+
+****Spent today on the software side. Powered an extra ESP32 that I had with USB, got WLED up, and hooked the custom aquarium dashboard that I made to my home network.****
+
+Tested it both ways. Changed the brightness on the dashboard of my page and it showed up in WLED right away. Then I changed the color in WLED and the dashboard preview picked it up. So the dashboard can send commands and read changes back, which was the whole point. 
+
+The temp sensor is still in works right now, i'm planning on using a esp32 supermini for that. Right now the interface has a temperature placeholder because I don't know yet how i'm going to get readings and graphs up into my webpage.
+
+Still waiting on the LED strip parts, so I couldn't test with actual lights, but it's nice to know the software side works with just the ESP32. Once the strip shows up It should be able to run.
+
+![](https://fabricate.hackclub-assets.com/7dcc6e9443bd943ecadc931c60c0f644e86949117c3a55fc1fce1d5b08e6adcf/image-jpeg/IMG_3925.jpeg)
+
+**Total time spent: 2h**
