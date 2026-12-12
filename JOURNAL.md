@@ -3,7 +3,7 @@ title: "TankGlow — Smart Aquarium LED Lighting"
 github: "https://github.com/prithcode/tankglow"
 description: "TankGlow is a DIY smart aquarium light I’m building with an ESP32 and an addressable LED strip. My goal is to control the color and brightness from my phone and automate a daily lighting schedule with gradual sunrise and sunset transitions. I’ll be documenting the wiring, setup, and testing on GitHub."
 created_at: "2026-12-08"
-total_time: "7h 30m"
+total_time: "9h"
 ---
 
 # December 11, 2026: Full research on the parts and wiring diagrams
@@ -61,3 +61,13 @@ Next, i'm probably gonna build the water proof box for the electronics.
 ![](https://fabricate.hackclub-assets.com/3902b27061d9c05bfac8c52abb66cbd3532d8d4b4b6a74bd1794f29598cf253c/image-jpeg/1797098027619-b7755103-69e9-439f-852f-5506377fe9f2_1.jpg)
 
 **Total time spent: 3h 30m**
+
+# December 12, 2026 (entry 2): drafted enclosure for the electronics
+<!-- fabricate:entry 6076 -->
+
+The enclosure is a super simple rectangular box with rounded outer corners and a shallow, open cavity. It will have plenty of room for the esp32 and other electronics aswell as being waterproof with an additional rectangular rubber gasket that will be added.
+
+![](https://fabricate.hackclub-assets.com/7c555308522a49b2b3f2fcfc68a020a52bf403ca9f06622b72b723c9c40f2d8c/image-png/Screenshot%202026-12-12%20141859.png)
+![](https://fabricate.hackclub-assets.com/9da522052cb329386ff008faace166a0f408fe9adc4a1f79bea728af1297846f/image-png/Screenshot%202026-12-12%20141835.png)
+
+**Total time spent: 1h 30m**
