@@ -72,7 +72,7 @@ The enclosure is a super simple rectangular box with rounded outer corners and a
 
 **Total time spent: 1h 30m**
 
-# December 12, 2026 (entry 3): Made a UI for the DS180 temp module and and LED strip
+# December 12, 2026 (entry 3): Made a UI for the DS18B20 temp module and and LED strip
 <!-- fabricate:entry 6086 -->
 
 ****Spent today on the software side. Powered an extra ESP32 that I had with USB, got WLED up, and hooked the custom aquarium dashboard that I made to my home network.****
