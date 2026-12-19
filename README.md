@@ -4,6 +4,10 @@ A Wi-Fi controlled light for my open-top fish tank. An ESP32 running WLED drives
 <img width="733" height="535" alt="Screenshot 2026-12-12 141835" src="https://github.com/user-attachments/assets/a7369ff9-5628-4508-8ffd-b65c78677503" />
 <img width="524" height="782" alt="Screenshot 2026-12-12 141859" src="https://github.com/user-attachments/assets/b0d5a705-8aef-49cc-80a9-20edb006072d" />
 <img width="525" height="193" alt="Screenshot 2026-12-12 at 5 48 56 PM" src="https://github.com/user-attachments/assets/56a80349-65d3-4481-8305-b99c10e6109e" />
+<img width="1637" height="873" alt="Screenshot 2026-12-19 at 11 50 20 AM" src="https://github.com/user-attachments/assets/aad734b0-ab79-4dda-b295-760f066a2efc" />
+<img width="1339" height="725" alt="Screenshot 2026-12-19 at 11 50 58 AM" src="https://github.com/user-attachments/assets/27431a70-db3f-4ac8-a655-8bcf72719e0c" />
+<img width="1339" height="454" alt="Screenshot 2026-12-19 at 11 50 41 AM" src="https://github.com/user-attachments/assets/cae057b1-b0df-4f1f-b94a-1fde8d314202" />
+
 
 
 |Part                                                      |Type|Quantity|Unit price (USD)|Line total (USD)|Link                                                                                                                                                                                                                                                                                                                                                                                                                                                  |Vendor                                     |Funding    |Notes                                                         |
